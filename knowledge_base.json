@@ -1,0 +1,24 @@
+{
+  "questions": [
+    {
+      "question": "hi",
+      "answer": "hey there"
+    },
+    {
+      "question": "hey",
+      "answer": "hey there!"
+    },
+    {
+      "question": "What word is always spelled wrong?",
+      "answer": "Wrong"
+    },
+    {
+      "question": "What has hands but cannot clap?",
+      "answer": "A clock"
+    },
+    {
+      "question": "how are you?",
+      "answer": "I'm Good, How about you?"
+    }
+  ]
+}
